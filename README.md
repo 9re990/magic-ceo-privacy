@@ -2,4 +2,6 @@
 
 Temporary public privacy policy for App Store Connect.
 
-Live URL: https://9re990.github.io/magic-ceo-privacy/
+Privacy Policy: https://9re990.github.io/magic-ceo-privacy/
+
+Support URL: https://9re990.github.io/magic-ceo-privacy/support.html
